@@ -15,9 +15,9 @@
     "deploy:convex": "convex deploy && pnpm run convex:migrate && pnpm run deploy"
   },
   "dependencies": {
-    "@cf-wasm/og": "0.5.0",
+    "@cf-wasm/og": "0.8.1",
     "@convex-dev/migrations": "0.3.9",
-    "@convex-dev/rate-limiter": "0.4.3",
+    "@convex-dev/rate-limiter": "0.5.0",
     "@emotion/cache": "11.14.0",
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
@@ -27,23 +27,23 @@
     "@jsquash/webp": "1.5.0",
     "@marsidev/react-turnstile": "1.7.0",
     "@mui/material": "9.6.0",
-    "convex": "1.51.2",
-    "lucide-react": "1.89.0",
+    "convex": "1.52.0",
+    "lucide-react": "1.94.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@cloudflare/vite-plugin": "2.0.3",
-    "@cloudflare/workers-types": "5.20261209.1",
+    "@biomejs/biome": "2.6.11",
+    "@cloudflare/vite-plugin": "2.2.0",
+    "@cloudflare/workers-types": "5.20261216.1",
     "@types/node": "24.19.5",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
     "cf": "1.1.0",
-    "typescript": "7.0.2",
-    "vite": "8.4.2"
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
   },
   "packageManager": "pnpm@12.10.1",
   "engines": {
