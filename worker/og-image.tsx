@@ -39,6 +39,7 @@ export function EstimateCard({
 		<div
 			style={{
 				display: 'flex',
+				boxSizing: 'border-box',
 				width: '100%',
 				height: '100%',
 				padding: '44px 56px 56px 44px',
@@ -50,6 +51,7 @@ export function EstimateCard({
 			<div
 				style={{
 					display: 'flex',
+					boxSizing: 'border-box',
 					flex: 1,
 					border: `4px solid ${colors.ink}`,
 					backgroundColor: colors.paper,
@@ -59,6 +61,7 @@ export function EstimateCard({
 				<div
 					style={{
 						display: 'flex',
+						boxSizing: 'border-box',
 						alignItems: 'center',
 						justifyContent: 'center',
 						width: 440,
@@ -71,6 +74,7 @@ export function EstimateCard({
 						src={imageSrc}
 						alt=""
 						style={{
+							boxSizing: 'border-box',
 							width: '100%',
 							height: '100%',
 							objectFit: 'cover',
@@ -81,6 +85,7 @@ export function EstimateCard({
 				<div
 					style={{
 						display: 'flex',
+						boxSizing: 'border-box',
 						flexDirection: 'column',
 						flex: 1,
 						padding: '36px 44px',
@@ -89,6 +94,7 @@ export function EstimateCard({
 					<div
 						style={{
 							display: 'flex',
+							boxSizing: 'border-box',
 							justifyContent: 'space-between',
 							paddingBottom: 16,
 							borderBottom: `3px solid ${colors.ink}`,
@@ -104,6 +110,7 @@ export function EstimateCard({
 					<div
 						style={{
 							display: 'flex',
+							boxSizing: 'border-box',
 							flexDirection: 'column',
 							justifyContent: 'center',
 							flex: 1,
@@ -125,6 +132,7 @@ export function EstimateCard({
 						<div
 							style={{
 								display: 'flex',
+								boxSizing: 'border-box',
 								fontSize: task ? 112 : 132,
 								fontWeight: 900,
 								letterSpacing: -8,
@@ -152,6 +160,7 @@ export function EstimateCard({
 					<div
 						style={{
 							display: 'flex',
+							boxSizing: 'border-box',
 							justifyContent: 'space-between',
 							alignItems: 'center',
 							fontSize: 22,
